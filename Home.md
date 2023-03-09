@@ -7,6 +7,9 @@
 
 ## CSS id & classes
     Id: showAllButtons
+        myApp
+        searchInput
+        searchbutton
 
 ## setupShowAllButtons()
     Find vis alle knap I dom med id: showAllButtons
