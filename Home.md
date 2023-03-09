@@ -2,8 +2,8 @@
 # Kode dokumentation
 
 ## Globale Variabler
-myPage: number: current side for vis alle funktionen
-myAppElement: indeholder dom element med id=myApp
+        myPage: number: current side for vis alle funktionen
+        myAppElement: indeholder dom element med id=myApp
 
 ## CSS id & classes
 	Id: showAllButtons
@@ -29,13 +29,13 @@ myAppElement: indeholder dom element med id=myApp
 	Kræver array med dataObjecter
 	Map array vis name og imgURL med template string
 
-##fetchMickyMouse()
+## fetchMickyMouse()
 	Kald loadingScreen()
         Fetch fra api baseret på id=4703: URI https://api.disneyapi.dev/characters/4703 
         Hvis vi har data, så kald showMickyMouse(data) med det data vi har fået. 
 	Hvis vi ikke har data så vis bruger at der gik noget galt: kald showError med en (”fejl 40”) - mangler i flowchart
 
-##showMickyMouse(data)
+## showMickyMouse(data)
 	Kræver dataObject med array
         Byg som template string.
 
@@ -44,7 +44,7 @@ myAppElement: indeholder dom element med id=myApp
         mySearchbutton: indeholder dom element med id=searchbutton
         addEventListener til mySearchbutton, der sender en string til fetchSearchName(string)
 
-##SearchEvent()
+## SearchEvent()
         addEventListener som validerer at der er søgt et navn 
         Hvis vi har data, så kald fetchSearchName(string) med det data vi har fået. 
 	Hvis vi ikke har data så vis bruger at der gik noget galt: kald showError med en (”fejl 40”) - mangler i flowchart
