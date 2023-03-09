@@ -2,22 +2,22 @@
 # Kode dokumentation
 
 ## Globale Variabler
-        myPage: number: current side for vis alle funktionen
-        myAppElement: indeholder dom element med id=myApp
+    myPage: number: current side for vis alle funktionen
+    myAppElement: indeholder dom element med id=myApp
 
 ## CSS id & classes
-	Id: showAllButtons
+    Id: showAllButtons
 
 ## setupShowAllButtons()
- 	Find vis alle knap I dom med id: showAllButtons
-	Reset myPage til 1
-        addEventListner skal kalde den fetchCharacterPage(myPage)
+    Find vis alle knap I dom med id: showAllButtons
+    Reset myPage til 1
+    addEventListner skal kalde den fetchCharacterPage(myPage)
 
 ## fetchCharacterPage(myPage)
-	Kald loadingScreen()
-        Fetch fra api baseret på myPage URI https://api.disneyapi.dev/characters?page=myPage //husk at bygge som template string.
-	Hvis vi har data, så kald showCharacterPage(data) med det data vi har fået. 
-	Hvis vi ikke har data så vis bruger at der gik noget galt: kald showError med en (”fejl 40”) - mangler i flowchart
+    Kald loadingScreen()
+    Fetch fra api baseret på myPage URI https://api.disneyapi.dev/characters?page=myPage //husk at bygge som template string.
+    Hvis vi har data, så kald showCharacterPage(data) med det data vi har fået. 
+    Hvis vi ikke har data så vis bruger at der gik noget galt: kald showError med en (”fejl 40”) - mangler i flowchart
 
 ## setupNavButtons()
     createElements for begge knapper (dom elementer)
